@@ -7,3 +7,7 @@ Landing page for the Rental Property Income & Expense Tracker 2027 (Excel/Google
 - Buy: https://playmaster72.gumroad.com/l/landlord-tracker-2027
 
 Record-keeping aid only — not tax advice.
+
+## Technical Walkthrough
+
+- [Build a Multi-Property IRS Schedule E Landlord Spreadsheet with Python + openpyxl (Dev.to)](https://dev.to/quietstacklab/build-a-multi-property-irs-schedule-e-landlord-spreadsheet-with-python-openpyxl-no-macros-2298)
