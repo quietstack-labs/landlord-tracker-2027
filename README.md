@@ -4,7 +4,7 @@ Landing page for the Rental Property Income & Expense Tracker 2027 (Excel/Google
 
 - Live page: https://quietstack-labs.github.io/landlord-tracker-2027/
 - Free sample: `landlord-tracker-2027-free-sample.pdf` (1-page rent ledger + Schedule E category cheat sheet)
-- Buy: https://playmaster72.gumroad.com/l/landlord-tracker-2027
+- Buy: https://quietstacklabs.gumroad.com/l/landlord-tracker-2027
 
 Record-keeping aid only — not tax advice.
 
